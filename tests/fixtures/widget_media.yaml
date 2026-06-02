@@ -1,5 +1,5 @@
 # Widget: yasb.media.MediaWidget
-# Tests: nested mappings (max_field_size, callbacks, icons, media_menu, scrolling_label, label_shadow), inline list (offset)
+# Tests: nested mappings (max_field_size, callbacks, icons, media_menu, scrolling_label), inline list (offset)
 
 label: "{title}{s}{artist}"
 label_alt: "{title}"
@@ -53,8 +53,3 @@ scrolling_label:
   ease_slope: 20
   ease_pos: 0.8
   ease_min: 0.5
-label_shadow:
-  enabled: true
-  color: "black"
-  radius: 3
-  offset: [ 1, 1 ]

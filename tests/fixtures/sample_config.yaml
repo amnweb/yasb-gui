@@ -21,7 +21,6 @@ bars:
       duration: 400
     blur_effect:
       enabled: false
-      acrylic: false
       dark_mode: false
       round_corners: false
       round_corners_type: "normal"

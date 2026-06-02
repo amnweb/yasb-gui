@@ -466,12 +466,6 @@ class BarsPage:
             )
             blur_panel.children.append(blur_enabled)
 
-            blur_acrylic = self._ui.create_toggle(t("bars_acrylic_effect"), blur.get("acrylic", False))
-            blur_acrylic.add_toggled(
-                lambda s, e: self._update_bar_nested(bar_name, "blur_effect", "acrylic", blur_acrylic.is_on)
-            )
-            blur_panel.children.append(blur_acrylic)
-
             blur_dark = self._ui.create_toggle(t("bars_dark_mode"), blur.get("dark_mode", False))
             blur_dark.add_toggled(
                 lambda s, e: self._update_bar_nested(bar_name, "blur_effect", "dark_mode", blur_dark.is_on)
@@ -702,7 +696,6 @@ class BarsPage:
             },
             "blur_effect": {
                 "enabled": False,
-                "acrylic": False,
                 "dark_mode": False,
                 "round_corners": False,
                 "round_corners_type": "normal",

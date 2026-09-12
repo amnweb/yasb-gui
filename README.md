@@ -4,6 +4,8 @@
   <img src="assets/promo.jpg" alt="YASB GUI" width="100%">
 </p>
 
+> **Project Discontinued:** Development and maintenance of YASB GUI have stopped due to lack of time. This app is outdated and no longer supported. Please refer to the official [YASB documentation](https://github.com/amnweb/yasb) for configuring your status bar instead.
+
 **YASB GUI** is a native configuration application for [YASB Reborn](https://github.com/amnweb/yasb) (Yet Another Status Bar). Built with WinUI 3, it provides a modern interface for managing your status bar configuration without manually editing YAML files.
 
 > **Note:** This application is currently in **beta**. Some features may be incomplete or subject to change. Please report any issues on the [GitHub Issues](https://github.com/amnweb/yasb-gui/issues) page.
